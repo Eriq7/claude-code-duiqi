@@ -1,6 +1,6 @@
 # /duiqi
 
-A Claude Code skill that makes AI tell you, in two lines, what it thinks your goal is and how to check it. Then it starts working. "Duiqi" (对齐) is Chinese for "align".
+A Claude Code skill that makes AI tell you, in two lines, what it thinks your goal is and how to check it. If it has to ask you something first, it asks. If not, it starts working. "Duiqi" (对齐) is Chinese for "align".
 
 ![Goal and check, in two lines](images/two-lines.png)
 
@@ -13,8 +13,8 @@ I think what matters now is being clear on two things: the goal, and how to chec
 ## What it does
 
 - **Two lines first.** The goal, and the one check that matters most. If it got you wrong, you see it right away.
-- **Then it starts.** It doesn't wait for your OK. If something looks wrong, you stop it.
-- **It asks only when it has to.** That's when your words can mean two different things and guessing wrong would give a different result.
+- **It asks only when it has to.** That's when a wrong guess would miss your goal and it isn't sure of its guess. Every question comes with its guess right below, so you can just say "yes".
+- **Nothing to ask? It starts.** It doesn't wait for your OK. If something looks wrong, you stop it.
 - **Your ideas are options, not orders.** If there's a better way, it uses that. If one fails, it tries the next.
 - **It comes back before anything risky.** Deleting or changing your files, sharing personal information, spending money, sending or publishing.
 - **It really runs the check** before it says "done".
